@@ -3,7 +3,7 @@ import glob
 import os
 
 RAW_FOLDER = "data_raw"
-OUTPUT_FILE = "output/laporan_penjualan.xlsx"
+OUTPUT_FILE = "output/final_cleaning.xlsx"
 Text_output = "output/report_cleaning.txt"
 
 # =========================
